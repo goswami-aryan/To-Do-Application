@@ -35,6 +35,7 @@ const createTodoRow = (taskText) => {
         create_div.remove();
     });
 
+    
     create_div.append(li, deleteBtn);
     input_content.append(create_div);
 };

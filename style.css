@@ -44,17 +44,18 @@ button {
     width: 6rem;
     height: 32px;
     margin: 0px 10px;
-    background-color: rgb(247, 97, 199);
+    background-color: rgb(0, 255, 85);
     border-radius: 3px;
-    color: #ffffff;
+    color: #000000;
     cursor: pointer;
-    transition: all 0.4s ease-in;
-    border-color: rgb(11 35 233);
+    transition: all 0.2s ease-in;
+    border-color: rgb(0, 0, 0);
 }
 
 button:hover {
     background-color: blue;
     transform: scale(1.03);
+    color: #fff;
 }
 
 
@@ -91,14 +92,17 @@ footer {
     font-size: 18px;
     text-align: left;
     word-break: break-word;
+    color: rgb(8, 0, 255);
 }
 
 .deletebtn {
-    background-color: beige;
-    color: red;
+    background-color: rgb(252, 0, 0);
+    color: #f5f5dc;
     transition: 0.2s ease-in-out;
+    border-color: rgb(0, 0, 0);
 }
 
 .deletebtn:hover {
-    background-color: aqua;
+    background-color: rgb(77, 31, 230);
+   
 }
